@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Inventory Management System
 
 ## Summative Lab: Python REST API with Flask
@@ -323,6 +322,4 @@ Software Engineering Student
 # License
 
 This project was developed for educational purposes as part of a Software Engineering Summative Lab.
-=======
 # summative-lab-5
->>>>>>> 67145b7e6a62e911628b86e9ef55a7e347362dfa
